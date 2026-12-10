@@ -1,0 +1,7 @@
+- Pain
+- Steak
+- Bacon
+- Salade
+- Tomate
+- Cornichon
+- Fromage
