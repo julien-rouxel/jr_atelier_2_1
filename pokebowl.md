@@ -1,0 +1,4 @@
+- riz
+- avocat
+- carottes rapés
+- mangue
